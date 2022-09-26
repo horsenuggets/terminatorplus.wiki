@@ -1,7 +1,9 @@
 # Downloads
+**This Page contains all the necessary things needed for you to download and setup the plugin.**
+***
 
 ## Versioning Scheme
-_**The Plugin is currently in Beta and follows a basic form of Semantic Versioning. 3.0-BETA was the first public version released to the public.**_
+_The Plugin is currently in Beta and follows a basic form of Semantic Versioning. 3.0-BETA was the first public version released to the public._
 ***
 
 ## Port Forwarding
