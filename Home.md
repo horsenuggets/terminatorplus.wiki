@@ -3,9 +3,9 @@
 ***
 
 ## Supported Versions
-• Spigot 1.16.5
+• Spigot 1.19.2
 
-_Server Owners can use this plugin with **ViaVersion** to achieve multi-version support. For example, you can use this Plugin on a Spigot 1.16.5 Server with the ViaVersion Plugin to allow 1.17+ clients to join too._
+_Server Owners can use this plugin with **ViaVersion** to achieve multi-version support. For example, you can use this Plugin on a Spigot 1.16.5 Server with the ViaVersion Plugin to allow 1.19.3+ clients to join too._
 ***
 
 ## Getting Started
@@ -19,6 +19,6 @@ _Server Owners can use this plugin with **ViaVersion** to achieve multi-version 
 * [**HorseNuggets**](https://github.com/HorseNuggets)
 * [**Legit4K**](https://github.com/Legit4K)
 * [**BattleDash**](https://github.com/BattleDash)
-* [**Badbird-5907**](https://github.com/Badbird-5907)
+* [**Badbird5907**](https://github.com/Badbird5907)
 * [**ThisTestUser**](https://github.com/ThisTestUser)
 * [**SyrFPS**](https://github.com/SyrFPS)
