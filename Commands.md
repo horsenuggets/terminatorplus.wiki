@@ -1,3 +1,5 @@
+# This page is very outdated.
+
 ## Commands
 These are all the commands that are currently available in the plugin. 
 
