@@ -3,9 +3,8 @@
 ***
 
 ## Supported Versions
-• Spigot 1.19.2
+• Spigot 1.19.4
 
-_Server Owners can use this plugin with **ViaVersion** to achieve multi-version support. For example, you can use this Plugin on a Spigot 1.16.5 Server with the ViaVersion Plugin to allow 1.19.3+ clients to join too._
 ***
 
 ## Getting Started
