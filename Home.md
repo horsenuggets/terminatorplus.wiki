@@ -3,7 +3,7 @@
 ***
 
 ## Supported Versions
-• Spigot 1.20.1
+• Spigot/Paper 1.20.1
 
 ***
 
