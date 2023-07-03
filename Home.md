@@ -3,7 +3,7 @@
 ***
 
 ## Supported Versions
-• Spigot 1.19.4
+• Spigot 1.20.1
 
 ***
 
